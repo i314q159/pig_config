@@ -1,4 +1,3 @@
-npm:billion-context
 npm:cc-safety-net
 npm:modern-web-guidance
 npm:pi-simplify
